@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI 引擎蜘蛛显式放行（GEO：允许抓取与引用）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://www.wangshifu.net/sitemap.xml
